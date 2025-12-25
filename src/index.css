@@ -1,0 +1,50 @@
+@import "tailwindcss";
+html{
+    scroll-behavior:smooth
+}
+body{
+    overflowx:0
+}
+.header li a.active{
+color:#5D83C9FF
+}
+.developer{
+    animation:animate 6s infinite linear 
+}
+@keyframes animate {
+    from{
+        background-position:0
+    }
+    to{
+        background-position:300%
+    }
+}
+@media(min-width:470px) and (max-width:639px){
+.aboutcard{
+    width:60%;
+}
+
+}
+@media(min-width:440px) and (max-width:639px){
+.card , .certificate{
+    width:80%;
+    margin:auto
+}
+.skils{
+    grid-template-columns:repeat(3,120px);
+    gap: 20px ;
+    max-width:550px;
+    padding-top:0px 
+
+}
+.skils .skiledCard{
+width:100%
+}
+
+}
+@media(min-width:470px) and (max-width:639px){
+.formDiv{
+    width:70%;
+}
+
+}
